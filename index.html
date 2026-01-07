@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karn Chem Corporation - Premium Industrial Chemicals</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="text/javascript">
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({pageLanguage: 'en'}, 'google_translate_element');
+        }
+    </script>
+    <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" style="cursor: pointer;">
+                    <i class="fas fa-flask"></i>
+                    <span>Karn Chem</span>
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#" class="nav-link active" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">Home</a></li>
+                    <li><a href="#products" class="nav-link">Products</a></li>
+                    <li><a href="#clients" class="nav-link">Clients</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="translate-wrapper">
+                    <div id="google_translate_element"></div>
+                </div>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="about-bg-slider">
+            <div class="about-bg-slide active"></div>
+            <div class="about-bg-slide"></div>
+            <div class="about-bg-slide"></div>
+            <div class="about-bg-slide"></div>
+        </div>
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>About Karn Chem Corporation</h3>
+                    <p>Established in 1994 by Dr. Kaushik N. Vyas, Karn Chem Corporation stands prominent amongst India's Photography, Electroplating, Fine Chemicals, Specialty Chemicals, Oil Field Chemicals & Leather Chemicals manufacturers. The company is well equipped with best high-tech equipment & is backed by skilled & dedicated professionals in research & development, production and administration.</p>
+                    
+                    <!-- More Content (Initially Hidden) -->
+                    <div class="more-content" id="moreContent">
+                        <p>Karn Chem is exporting products to different countries like <strong>USA, UK, Switzerland, Nepal, Bangladesh, Germany, Spain, Portugal, Italy, South Africa, Canada, Indonesia, Sweden & Mauritius</strong> and now is in the process of expanding its business in international market.</p>
+                        
+                        <p>Karn Chem has introduced majority of chemical products used in Photography, Pharmaceutical, Oil Fields industries, Leather & Electroplating industries. With access to the latest technological advances worldwide, the company is ready & able to meet any new challenges to its expertise and energies.</p>
+                        
+                        <div class="founder-info">
+                            <h4><i class="fas fa-user-tie"></i> More About Dr. Kaushik Vyas</h4>
+                            <div class="positions-grid">
+                                <div class="position-card" onclick="togglePosition(this)">
+                                    <div class="position-icon">
+                                        <i class="fas fa-briefcase"></i>
+                                    </div>
+                                    <h5>Chairman and M.D.</h5>
+                                    <p class="position-title"><strong>Rushi Photochem Pvt. Ltd.</strong></p>
+                                    <p class="position-details">Marketing, exporting and importing chemicals in India and in global market.</p>
+                                </div>
+                                
+                                <div class="position-card" onclick="togglePosition(this)">
+                                    <div class="position-icon">
+                                        <i class="fas fa-building"></i>
+                                    </div>
+                                    <h5>Chairman and M.D.</h5>
+                                    <p class="position-title"><strong>Rushi Infracon Pvt. Ltd.</strong></p>
+                                    <p class="position-details">Engaged in construction infrastructure development and real estate investments and advice in India as well as in global market.</p>
+                                </div>
+                                
+                                <div class="position-card" onclick="togglePosition(this)">
+                                    <div class="position-icon">
+                                        <i class="fas fa-graduation-cap"></i>
+                                    </div>
+                                    <h5>Director</h5>
+                                    <p class="position-title"><strong>National Institute of Fashion Technology</strong></p>
+                                    <p class="position-details">Ministry of Textile Government of India organization running NIFT college in Mauritius.</p>
+                                </div>
+                                
+                                <div class="position-card" onclick="togglePosition(this)">
+                                    <div class="position-icon">
+                                        <i class="fas fa-tooth"></i>
+                                    </div>
+                                    <h5>Member</h5>
+                                    <p class="position-title"><strong>Mauras College of Dentistry and Oral Research Institute</strong></p>
+                                    <p class="position-details">The only self-financed Dental College in Mauritius having affiliation with Bhavnagar University for B.D.S. and M.D.S. courses along with all required approvals from Dental Council of India.</p>
+                                </div>
+                                
+                                <div class="position-card" onclick="togglePosition(this)">
+                                    <div class="position-icon">
+                                        <i class="fas fa-hands-helping"></i>
+                                    </div>
+                                    <h5>Chairman</h5>
+                                    <p class="position-title"><strong>Aadhar Medical and Educational Foundation</strong></p>
+                                    <p class="position-details">A foundation rendering medical as well as educational services to socially and economically backwards peoples in rural areas. Organizes free medical and dental camps and supplies all educational needs to poor and needy children.</p>
+                                </div>
+                                
+                                <div class="position-card" onclick="togglePosition(this)">
+                                    <div class="position-icon">
+                                        <i class="fas fa-hospital"></i>
+                                    </div>
+                                    <h5>Secretary</h5>
+                                    <p class="position-title"><strong>R.F. Gandhi A.K. Trust - Manubhai Patel Dental Colleges and Hospital</strong></p>
+                                    <p class="position-details">First self-financed dental college situated at Vadodara, Gujarat, India. Having affiliation with Bhavnagar University for B.D.S course along with all approvals from Dental Council of India.</p>
+                                </div>
+                                
+                                <div class="position-card" onclick="togglePosition(this)">
+                                    <div class="position-icon">
+                                        <i class="fas fa-ribbon"></i>
+                                    </div>
+                                    <h5>Joint Secretary</h5>
+                                    <p class="position-title"><strong>Gujarat Aids Cancer and Narmada Bachav Trust - Way to Unity Trust</strong></p>
+                                    <p class="position-details">Organizations conducting activities for AIDS awareness, Medical Camps and Cultural programs like Garba Mahotsav, Bodade festival and Musical nights.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <button class="more-btn" id="moreBtn" onclick="toggleMoreContent()">
+                        <span id="moreBtnText">Read More</span>
+                        <i class="fas fa-chevron-down" id="moreBtnIcon"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number" data-target="32">0</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="500">0</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-label">Products</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-target="100">0</div>
+                    <div class="stat-label">Team Members</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Products</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">High-quality chemicals for various industrial applications</p>
+            </div>
+            <div class="product-filter">
+                <button class="filter-btn active" data-filter="all">All Products</button>
+                <button class="filter-btn" data-filter="sodium">Sodium Compounds</button>
+                <button class="filter-btn" data-filter="potassium">Potassium Compounds</button>
+                <button class="filter-btn" data-filter="other">Others</button>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Product Cards will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Section -->
+    <section id="clients" class="clients">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Clients</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">Trusted by leading companies across industries</p>
+            </div>
+            <div class="clients-slider">
+                <div class="clients-track" id="clientsTrack">
+                    <!-- Client logos will be generated by JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contact Us</h2>
+                <div class="title-underline"></div>
+                <p class="section-subtitle">For other details please contact us at the following address</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-offices">
+                    <!-- Works -->
+                    <div class="office-card">
+                        <div class="office-icon">
+                            <i class="fas fa-industry"></i>
+                        </div>
+                        <h3>Works</h3>
+                        <p>C-1/128/21, G.I.D.C. Estate,<br>
+                        Nandesari,<br>
+                        Vadodara - 391340<br>
+                        Gujarat, India.</p>
+                        <div class="office-contact">
+                            <i class="fas fa-fax"></i>
+                            <a href="tel:+912652840531">091-265-2840531</a>
+                        </div>
+                    </div>
+
+                    <!-- Registered Office -->
+                    <div class="office-card">
+                        <div class="office-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>Registered Office</h3>
+                        <p>102, Venice Flats, Punit Nagar,<br>
+                        Old Padra Road,<br>
+                        Vadodara - 390015<br>
+                        Gujarat, India.</p>
+                        <div class="office-contact">
+                            <i class="fas fa-fax"></i>
+                            <a href="tel:+912652358914">091-265-2358914</a>
+                        </div>
+                    </div>
+
+                    <!-- Corporate Office -->
+                    <div class="office-card">
+                        <div class="office-icon">
+                            <i class="fas fa-building"></i>
+                        </div>
+                        <h3>Corporate Office</h3>
+                        <p>B-2 Aaditya Appartment<br>
+                        Punitnagar, Old Padra Road,<br>
+                        Vadodara - 390015</p>
+                        <div class="office-contact">
+                            <i class="fas fa-fax"></i>
+                            <a href="tel:+912652331224">091-265-2331224</a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Person -->
+                    <div class="office-card contact-person">
+                        <div class="office-icon">
+                            <i class="fas fa-user-tie"></i>
+                        </div>
+                        <h3>Contact Person</h3>
+                        <p class="person-name">Dr. Kaushik N Vyas</p>
+                        <div class="office-contact">
+                            <i class="fas fa-mobile-alt"></i>
+                            <a href="tel:+919824041224">9824041224</a>, <a href="tel:+919998980525">9998980525</a>
+                        </div>
+                        <div class="office-contact">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:drvyas@karnchem.com">drvyas@karnchem.com</a>
+                        </div>
+                        <div class="office-contact">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:karn_chem@rediffmail.com">karn_chem@rediffmail.com</a>
+                        </div>
+                        <div class="office-contact">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@karnchem.com">info@karnchem.com</a>
+                        </div>
+                    </div>
+
+                    <!-- UK Office -->
+                    <div class="office-card international">
+                        <div class="office-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3>UK (United Kingdom)</h3>
+                        <p class="person-name">Nikesh Patel</p>
+                        <p>243, Stanford Road,<br>
+                        Norbury, London.<br>
+                        SW16 4QH</p>
+                        <div class="office-contact">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+442087647543">0044-208 764 7543</a>
+                        </div>
+                    </div>
+
+                    <!-- USA Office -->
+                    <div class="office-card international">
+                        <div class="office-icon">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                        <h3>USA (United States of America)</h3>
+                        <p class="person-name">Hitesh Patel</p>
+                        <p>7911 Fawn Run<br>
+                        Jessup<br>
+                        MD. USA 20794</p>
+                        <div class="office-contact">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+13014987976">001-301 498 7976</a>
+                        </div>
+                        <div class="office-contact">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+13013679915">301 367 9915</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Karn Chem Corporation</h3>
+                    <p>Leading manufacturer of Photography, Electroplating, Fine Chemicals & Leather Chemicals since 1994.</p>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#" onclick="window.scrollTo({top: 0, behavior: 'smooth'}); return false;">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#clients">Clients</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Products</h3>
+                    <ul>
+                        <li><a href="#products">Sodium Compounds</a></li>
+                        <li><a href="#products">Potassium Compounds</a></li>
+                        <li><a href="#products">Fine Chemicals</a></li>
+                        <li><a href="#products">Specialty Chemicals</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Karn Chem Corporation, Vadodara, Gujarat, India. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Product Detail Modal -->
+    <div class="product-modal" id="productModal">
+        <div class="modal-overlay" onclick="closeProductModal()"></div>
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeProductModal()">
+                <i class="fas fa-times"></i>
+            </button>
+            <div class="modal-body" id="modalBody">
+                <!-- Product details will be inserted here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
